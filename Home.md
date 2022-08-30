@@ -17,8 +17,8 @@ Welcome to the BridgeEye wiki!
 | xpollinatev2 | 2022/3/14        | Contract RPC Call, Websocket request |                             | Router Address                                 | Fixed Fee, Ratio                         | rename to connext, should be divided to multi batches or cache old results (unstable), should LOAD_AGAIN |
 | hyphen       | 2022/08/20       | Contract RPC Call                    |                             |                                                | LP Fee + Transaction Fee + Reward Amount | LOAD_AGAIN                                                   |
 | synapse      | 2022/05/16       | SynapseBridge SDK                    |                             |                                                | Bridge Fee + LP Fee                      |                                                              |
-| stargate     | 2022/08/18       | HTTP API V3, Contract RPC Cal        |                             |                                                | LP Fee                                   |                                                              |
-| Rainbow      | 2022/08/09       | HTTP API V3,                         |                             |                                                | Gas Fee                                  |                                                              |
+| stargate     | 2022/08/18       | Contract RPC Call                    |                             |                                                | LP Fee                                   |                                                              |
+| Rainbow      | 2022/08/09       | HTTP API                             |                             |                                                | Gas Fee                                  |                                                              |
 |              |                  |                                      |                             |                                                |                                          |                                                              |
 
 
